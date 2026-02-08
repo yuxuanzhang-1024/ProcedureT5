@@ -285,7 +285,7 @@ class CGMDataModule(DataModule):
         )
 
         if padding == "max_length":
-            targets["inputs_ids"] = [
+            targets["input_ids"] = [
                 -100 if x == self.tokenizer.pad_token_id else x
                 for x in targets["input_ids"]
             ]
